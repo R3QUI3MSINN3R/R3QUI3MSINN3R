@@ -48,7 +48,8 @@
 </p>
 <div align= "center">
 <p align="center"> thank you for nominating me as Pizza Guy !
-<p align="center">  @ᴘᴛ_ꜱʜɪᴘ_ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ @ʙᴜɴɴʏ-ᴛᴏᴡɴ @ᴅᴀɢɢᴇʀꜱᴛʀᴜᴄᴋᴍᴀɢᴇ @ᴘᴛ-ꜰᴀꜱʜɪᴏɴ @ᴛʜᴇ-ᴛᴇᴍᴘɪꜱᴛ @ᴘᴏɴʏ-ᴛᴏᴡɴ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ
+<p align="center">  @ᴘᴛ_ꜱʜɪᴘ_ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ @ʙᴜɴɴʏ-ᴛᴏᴡɴ @ᴅᴀɢɢᴇʀꜱᴛʀᴜᴄᴋᴍᴀɢᴇ @ᴘᴛ-ꜰᴀꜱʜɪᴏɴ @ᴛʜᴇ-ᴛᴇᴍᴘɪꜱᴛ @ᴘᴏɴʏ-ᴛᴏᴡɴ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ @ᴍᴀʀᴠᴇʟᴏᴜꜱ-ᴘᴛ @ᴊᴜᴍɪɴᴏᴛᴏᴡɴ
+
 
  <div align= "center"><img width="441" height="20" alt="Screenshot 2026-11-28 180531" src="https://github.com/user-attachments/assets/b9fa1b78-16cc-441e-a29e-8a64fa39548e" />
 
@@ -59,6 +60,10 @@
  <div align= "center"><img width="441" height="20" alt="Screenshot 2026-11-23 220707" src="https://github.com/user-attachments/assets/66e8b694-7297-42a2-9868-ac87288ccb3b" />
   
  <div align= "center"><img width="425" height="22" alt="Screenshot 2026-11-23 220014" src="https://github.com/user-attachments/assets/f57eedb9-71ee-4d09-a28b-195213e4ae4b" />
+
+ <div align= "center"><img width="395" height="20" alt="Screenshot 2026-12-01 212145" src="https://github.com/user-attachments/assets/b0ab34fc-aae9-40e4-a160-21bf7c7bbe4b" />
+
+ <div align= "center"><img width="399" height="17" alt="Screenshot 2026-12-01 212606" src="https://github.com/user-attachments/assets/27cc3a4b-73d9-48b7-9112-6251bb4723c0" />
 
   
 </details>
