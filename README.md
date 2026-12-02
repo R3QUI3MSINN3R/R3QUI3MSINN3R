@@ -47,7 +47,6 @@
   </summary>
 </p>
 <div align= "center">
-<p align="center"> thank you for nominating me as Pizza Guy !
 <p align="center">  @ᴘᴛ_ꜱʜɪᴘ_ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ @ʙᴜɴɴʏ-ᴛᴏᴡɴ @ᴅᴀɢɢᴇʀꜱᴛʀᴜᴄᴋᴍᴀɢᴇ @ᴘᴛ-ꜰᴀꜱʜɪᴏɴ @ᴛʜᴇ-ᴛᴇᴍᴘɪꜱᴛ @ᴘᴏɴʏ-ᴛᴏᴡɴ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ @ᴍᴀʀᴠᴇʟᴏᴜꜱ-ᴘᴛ @ᴊᴜᴍɪɴᴏᴛᴏᴡɴ
 
 
