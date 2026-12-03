@@ -7,7 +7,7 @@
 ᵃʳᵗ ᵇʸ ᵐᵉ
     
 <p align="center">
-Ｌ ｌ ｏ ｙ ｄ  ／  Ｔ ａ ｐ ｐ ａ
+Ｌ ｌ ｏ ｙ ｄ
   <p align="center">
 ʜᴇ / ʜɪᴍ . ɪᴛᴀ / ᴇɴɢ . 20 ʏᴏ
 <p align="center">
