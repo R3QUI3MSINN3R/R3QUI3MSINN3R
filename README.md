@@ -1,5 +1,5 @@
 <p align="center">
-<img width="140" src="https://komarev.com/ghpvc/?username=your-github-username&label=souls delivered&color=c30010">
+<img width="140" src="https://komarev.com/ghpvc/?username=your-github-username&label=souls-delivered&color=c30010">
 
 <p align="center">
 ᴛʜᴇ ᴡᴏʀʟᴅ ɪꜱ ʏᴏᴜʀ ᴄᴀɴᴠᴀꜱ, ꜱᴏ ᴛᴀᴋᴇ ᴜᴘ ʏᴏᴜʀ ʙʀᴜꜱʜ ᴀɴᴅ ᴘᴀɪɴᴛ ᴛʜᴇ ᴡᴏʀʟᴅ 
