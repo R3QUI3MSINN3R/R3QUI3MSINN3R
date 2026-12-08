@@ -41,7 +41,7 @@
   </summary>
 </p>
 <div align= "center">
-<p align="center">  @ᴘᴛ_ꜱʜɪᴘ_ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ @ʙᴜɴɴʏ-ᴛᴏᴡɴ @ᴅᴀɢɢᴇʀꜱᴛʀᴜᴄᴋᴍᴀɢᴇ @ᴘᴛ-ꜰᴀꜱʜɪᴏɴ @ᴛʜᴇ-ᴛᴇᴍᴘɪꜱᴛ @ᴘᴏɴʏ-ᴛᴏᴡɴ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ @ᴍᴀʀᴠᴇʟᴏᴜꜱ-ᴘᴛ @ᴊᴜᴍɪɴᴏᴛᴏᴡɴ
+<p align="center">  @ᴘᴛ_ꜱʜɪᴘ_ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ @ʙᴜɴɴʏ-ᴛᴏᴡɴ @ᴅᴀɢɢᴇʀꜱᴛʀᴜᴄᴋᴍᴀɢᴇ @ᴘᴛ-ꜰᴀꜱʜɪᴏɴ @ᴛʜᴇ-ᴛᴇᴍᴘɪꜱᴛ @ᴘᴏɴʏ-ᴛᴏᴡɴ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ @ᴍᴀʀᴠᴇʟᴏᴜꜱ-ᴘᴛ @ᴊᴜᴍɪɴᴏᴛᴏᴡɴ @ᴘᴛ-ꜱʜɪᴘ-ɴᴏᴍɪɴᴀᴛɪᴏɴꜱ
 
 
  <div align= "center"><img width="441" height="20" alt="Screenshot 2026-11-28 180531" src="https://github.com/user-attachments/assets/b9fa1b78-16cc-441e-a29e-8a64fa39548e" />
@@ -57,6 +57,9 @@
  <div align= "center"><img width="395" height="20" alt="Screenshot 2026-12-01 212145" src="https://github.com/user-attachments/assets/b0ab34fc-aae9-40e4-a160-21bf7c7bbe4b" />
 
  <div align= "center"><img width="399" height="17" alt="Screenshot 2026-12-01 212606" src="https://github.com/user-attachments/assets/27cc3a4b-73d9-48b7-9112-6251bb4723c0" />
+
+  <div align= "center"><img width="470" height="19" alt="Screenshot 2026-12-08 010920" src="https://github.com/user-attachments/assets/d6200a54-4686-4fb2-a96a-6916d18531d2" />
+
 
   
 </details>
