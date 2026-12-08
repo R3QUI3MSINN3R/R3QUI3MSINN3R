@@ -15,6 +15,7 @@
 ʜᴇ / ʜɪᴍ . ɪᴛᴀ / ᴇɴɢ . 20 ʏᴏ
 <p align="center"> INT and C + H are appreciated
 ​<p align="center"> most of the time I'm sitting with my friends but feel free to join
+<p align="center"> I'm 99% of the time offtab or afk so w2i
 
 <div align="center">
 <details>
