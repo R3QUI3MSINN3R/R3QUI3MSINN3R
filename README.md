@@ -13,8 +13,8 @@
 Ｌ ｌ ｏ ｙ ｄ
   <p align="center">
 ʜᴇ / ʜɪᴍ . ɪᴛᴀ / ᴇɴɢ . 20 ʏᴏ
-<p align="center">​🇮​​🇳​​🇹​ ​🇦​​🇳​​🇩​ ​🇨​ + ​🇭​ ​🇦​​🇷​​🇪​ ​🇦​​🇵​​🇵​​🇷​​🇪​​🇨​​🇮​​🇦​​🇹​​🇪​​🇩​
-​<p align="center">🇲​​🇴​​🇸​​🇹​ ​🇴​​🇫​ ​🇹​​🇭​​🇪​ ​🇹​​🇮​​🇲​​🇪​ ​🇮​❜​🇲​ ​🇸​​🇮​​🇹​​🇹​​🇮​​🇳​​🇬​ ​🇼​​🇮​​🇹​​🇭​ ​🇫​​🇷​​🇮​​🇪​​🇳​​🇩​​🇸​ ​🇧​​🇺​​🇹​ ​🇫​​🇪​​🇪​​🇱​ ​🇫​​🇷​​🇪​​🇪​ ​🇹​​🇴​ ​🇯​​🇴​​🇮​​🇳​
+<p align="center"> INT and C + H are appreciated
+​<p align="center"> most of the time I'm sitting with my friends but feel free to join
 
 <div align="center">
 <details>
