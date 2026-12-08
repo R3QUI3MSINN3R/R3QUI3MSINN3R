@@ -90,7 +90,7 @@
  <div align= "center">
 ʙᴀꜱɪᴄ ᴅɴɪ
  <div align= "center">
-ᴜɴᴅᴇʀ 18 (ᴜɴʟᴇꜱꜱ ꜰʀɪᴇɴᴅꜱ)
+ᴜɴᴅᴇʀ 16 (ᴜɴʟᴇꜱꜱ ꜰʀɪᴇɴᴅꜱ)
  <div align= "center">
 ɪꜰ ʏᴏᴜ'ʀᴇ ʟᴏᴏᴋɪɴɢ ꜰᴏʀ ᴀ ᴘᴀʀᴛɴᴇʀ
  <div align= "center">
