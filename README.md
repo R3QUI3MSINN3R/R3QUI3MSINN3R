@@ -24,7 +24,7 @@
   </summary>
 </p>
  <div align= "center">
-@ᴅ3ᴠ0ᴛɪᴏɴ @ᴛʜᴇᴜʟᴛɪᴍᴀᴛᴇᴋᴏʜᴀᴍꜱᴛᴇʀ @ꜰʟᴏᴡᴇʀꜱᴀɴ02  @ꜱᴏɴɴᴇʟʟɪɴᴏᴇɴᴛʜᴜꜱɪᴀꜱᴛ @ʟᴏᴠɪɴɢʟ3ᴛᴛᴇʀꜱ  @ᴢᴀᴄᴋɪɴɢᴀʀᴏᴜɴᴅ @ᴡʏɴʜɴɪɪᴇ @ʟᴜɴᴀʀꜱᴀʀɪᴀ
+@d3votion (<3) @theultimatekohamster @flowersan02 @sonnellinoenthusiast @lovingl3tters  @zackingaround @wynhniie  @lunarsaria @dr-vanta
 <div align= "center">
   ʜᴏɴᴏʀᴀʙʟᴇ ᴍᴇɴᴛɪᴏɴ ᴛᴏ ᴛʜᴏꜱᴇ ᴡʜᴏ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ɢɪᴛʜᴜʙ - ʏᴏᴜ'ʀᴇ ᴀʟʟ ᴀᴍᴀᴢɪɴɢ ꜰʀɪᴇɴᴅꜱ
 </details> 
