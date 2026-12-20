@@ -56,7 +56,7 @@
 
   <div align= "center"><img width="470" height="19" alt="Screenshot 2026-12-08 010920" src="https://github.com/user-attachments/assets/d6200a54-4686-4fb2-a96a-6916d18531d2" />
 
-  <img width="401" height="21" alt="Screenshot 2026-12-20 132000" src="https://github.com/user-attachments/assets/0c1d5a7e-788a-474e-85d7-5e779a9c6db8" />
+ <div align= "center"><img width="401" height="21" alt="Screenshot 2026-12-20 132000" src="https://github.com/user-attachments/assets/0c1d5a7e-788a-474e-85d7-5e779a9c6db8" />
 
 
   
