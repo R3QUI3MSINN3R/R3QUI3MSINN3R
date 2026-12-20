@@ -59,9 +59,6 @@
  <div align= "center"><img width="401" height="21" alt="Screenshot 2026-12-20 132000" src="https://github.com/user-attachments/assets/0c1d5a7e-788a-474e-85d7-5e779a9c6db8" />
   
   <div align= "center"><img width="421" height="26" alt="Screenshot 2026-12-20 132350" src="https://github.com/user-attachments/assets/248b197a-ff54-44f4-b6d6-4219d12c8fc8" />
-
-
-
   
 </details>
 
