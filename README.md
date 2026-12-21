@@ -96,4 +96,4 @@
 </details> 
 
 <p align="center">
-if you're friends/in contact with NikaMokochi, please be aware that they're a really weird person. For details and proofs: https://drive.google.com/drive/folders/13n-5m8RTAI4dwFQC9N_8hM2tjtsWy6Ru?usp=sharing
+if you're friends/in contact with NikaMokochi, please be aware that they're a really weird person. For details and proofs: [google document](https://drive.google.com/file/d/1AUKDBrMU-Ke1JAQBiUJTww4Ib7LQ8K2d/view?usp=sharing)
