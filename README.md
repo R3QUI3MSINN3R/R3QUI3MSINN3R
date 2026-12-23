@@ -24,7 +24,7 @@
   </summary>
 </p>
  <div align= "center">
-@d3votion (<3) @theultimatekohamster @flowersan02 @sonnellinoenthusiast @Soapyypaws @lovingl3tters  @zackingaround @wynhniie  @lunarsaria @dr-vanta
+@D3V0TION (<3) @theultimatekohamster @flowersan02 @sonnellinoenthusiast @Soapyypaws @lovingl3tters  @zackingaround @wynhniie  @lunarsaria @dr-vanta
 <div align= "center">
   ʜᴏɴᴏʀᴀʙʟᴇ ᴍᴇɴᴛɪᴏɴ ᴛᴏ ᴛʜᴏꜱᴇ ᴡʜᴏ ᴅᴏɴ'ᴛ ʜᴀᴠᴇ ɢɪᴛʜᴜʙ - ʏᴏᴜ'ʀᴇ ᴀʟʟ ᴀᴍᴀᴢɪɴɢ ꜰʀɪᴇɴᴅꜱ
 </details> 
