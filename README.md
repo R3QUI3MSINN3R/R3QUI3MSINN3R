@@ -96,6 +96,3 @@
  <div align= "center">
 ɪꜰ ʏᴏᴜ ʏᴜᴍᴇꜱʜɪᴘ ᴡɪᴛʜ ᴛʜᴇ ᴄʜᴀʀᴀᴄᴛᴇʀ ɪ'ᴍ ᴄᴜʀʀᴇɴᴛʟʏ ᴜꜱɪɴɢ - ᴊᴜꜱᴛ ᴅᴏɴ'ᴛ ᴛʀᴇᴀᴛ ᴍᴇ ᴀꜱ ʏᴏᴜʀ ꜰ/ᴏ, ɪᴛ ᴍᴀᴋᴇꜱ ᴍᴇ ᴜɴᴄᴏᴍꜰᴏʀᴛᴀʙʟᴇ
 </details> 
-
-<p align="center">
-if you're friends/in contact with NikaMokochi, please be aware that they're a really weird person. For details and proofs: https://drive.google.com/file/d/1AUKDBrMU-Ke1JAQBiUJTww4Ib7LQ8K2d/view?usp=sharing
