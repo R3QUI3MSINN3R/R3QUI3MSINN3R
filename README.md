@@ -14,8 +14,8 @@
   <p align="center">
 ʜᴇ / ʜɪᴍ . ɪᴛᴀ / ᴇɴɢ . 20 ʏᴏ
 <p align="center"> INT and C + H are appreciated
-​<p align="center"> most of the time I'm sitting with my friends but feel free to join
-<p align="center"> I'm 99% of the time offtab or afk so w2i
+​<p align="center"> most of the time I'm sitting with my friends but feel free to join, also w2i bc I offtab/afk a lot
+<p align="center"> glorypizza shippers PLEASE INT y'all are so rare
 
 <div align="center">
 <details>
