@@ -90,7 +90,7 @@
  <div align= "center">
 ʙᴀꜱɪᴄ ᴅɴɪ
  <div align= "center">
-ᴜɴᴅᴇʀ 16 (ᴜɴʟᴇꜱꜱ ꜰʀɪᴇɴᴅꜱ)
+minors iwc/dni under 16 (unless friend)
  <div align= "center">
 ɪꜰ ʏᴏᴜ'ʀᴇ ʟᴏᴏᴋɪɴɢ ꜰᴏʀ ᴀ ᴘᴀʀᴛɴᴇʀ
  <div align= "center">
